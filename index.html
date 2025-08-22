@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Glide Cakes — Toko Kue</title>
+  <link rel="preload" href="assets/images/berry-roll.jpg" as="image">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="container">
+    <div class="brand">
+      <img class="logo" src="assets/svg/cupcake.svg" alt="Logo Glide Cakes" width="40" height="40">
+      <h1>Glide <span>Cakes</span></h1>
+    </div>
+    <nav>
+      <a href="#produk">Produk</a>
+      <a href="#testimoni">Testimoni</a>
+      <a href="#kontak">Kritik & Saran</a>
+      <button class="btn primary" id="checkoutBtn">Checkout</button>
+      <div class="cart">
+        <button id="cartBtn" class="btn">🧺 <span id="cartCount">0</span></button>
+        <div id="cartPanel" class="cart-panel"></div>
+      </div>
+    </nav>
+  </header>
+
+  <section class="hero container">
+    <div class="hero-text">
+      <h2>Manisnya <span class="accent">kebahagiaan</span> yang meluncur lembut 🎂</h2>
+      <p>Color scheme: butter yellow, sky blue, peach pink. Kue fresh daily, bebas pengawet, bisa pre-order.</p>
+      <a href="#produk" class="btn primary">Lihat Produk</a>
+    </div>
+    <img src="assets/images/berry-roll.jpg" alt="Best seller berry roll" class="hero-img"/>
+  </section>
+
+  <section id="produk" class="container">
+    <h3>Produk Terlaris</h3>
+    <div class="slider" data-max="5" id="slider">
+      <button class="nav prev" aria-label="Sebelumnya">‹</button>
+      <div class="track">
+        <article class="card">
+          <img src="assets/images/berry-roll.jpg" alt="Berry Roll">
+          <div class="info">
+            <h4>Berry Roll</h4><p>Rp 85.000</p>
+            <button class="btn add" data-name="Berry Roll" data-price="85000">Tambah ke Keranjang</button>
+          </div>
+        </article>
+        <article class="card">
+          <img src="assets/images/mini-cheesecakes.jpg" alt="Mini Cheesecakes">
+          <div class="info">
+            <h4>Mini Cheesecakes</h4><p>Rp 60.000</p>
+            <button class="btn add" data-name="Mini Cheesecakes" data-price="60000">Tambah ke Keranjang</button>
+          </div>
+        </article>
+        <article class="card">
+          <img src="assets/images/strawberry-mochi.jpg" alt="Strawberry Mochi">
+          <div class="info">
+            <h4>Strawberry Mochi</h4><p>Rp 35.000</p>
+            <button class="btn add" data-name="Strawberry Mochi" data-price="35000">Tambah ke Keranjang</button>
+          </div>
+        </article>
+        <article class="card">
+          <img src="assets/images/matcha-cookies.jpg" alt="Matcha Cookies">
+          <div class="info">
+            <h4>Matcha Cookies</h4><p>Rp 30.000</p>
+            <button class="btn add" data-name="Matcha Cookies" data-price="30000">Tambah ke Keranjang</button>
+          </div>
+        </article>
+        <article class="card">
+          <img src="assets/images/black-forest-cupcakes.jpg" alt="Black Forest Cupcakes">
+          <div class="info">
+            <h4>Black Forest Cupcakes</h4><p>Rp 50.000</p>
+            <button class="btn add" data-name="Black Forest Cupcakes" data-price="50000">Tambah ke Keranjang</button>
+          </div>
+        </article>
+      </div>
+      <button class="nav next" aria-label="Berikutnya">›</button>
+    </div>
+  </section>
+
+  <section class="icons container">
+    <img src="assets/svg/heart.svg" alt="disukai">
+    <img src="assets/svg/star.svg" alt="bintang">
+    <img src="assets/svg/cupcake.svg" alt="cupcake">
+  </section>
+
+  <section id="testimoni" class="container testimonials">
+    <h3>Testimoni Pelanggan</h3>
+    <div class="grid">
+      <blockquote>“Cheesecakesnya lembut banget! Pasti repeat.” <cite>— Aurel</cite></blockquote>
+      <blockquote>“Pengiriman cepat, rasa mantap, tampilan cantik.” <cite>— Dipa</cite></blockquote>
+      <blockquote>“Cupcakes-nya favorit anak-anak. Harga ramah!” <cite>— Nisa</cite></blockquote>
+    </div>
+  </section>
+
+  <section id="kontak" class="container contact">
+    <h3>Kritik & Saran</h3>
+    <form id="formKritik">
+      <div class="row">
+        <input required name="nama" placeholder="Nama">
+        <input required name="email" placeholder="Email">
+      </div>
+      <textarea required name="pesan" rows="4" placeholder="Tulis pesan kamu di sini..."></textarea>
+      <button class="btn primary" type="submit">Kirim</button>
+      <p id="formMsg" class="muted" aria-live="polite"></p>
+    </form>
+  </section>
+
+  <footer class="container">
+    <div class="address">
+      <strong>Alamat Toko:</strong>
+      <p>Jl. Bersama ke arah yang lebih baik baik RT 00 RW 01</p>
+    </div>
+    <p class="copyright">© <span id="year"></span> Glide Cakes · Made with ♥</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
